@@ -29,6 +29,7 @@ def render_blend_cams(blend_path, cam_outputs, res_x=1280, res_y=720):
 
 
 if __name__ == "__main__":
+    # 仅保留角色阵列预览渲染；新盘山场景（v3 寒鸦岭·镇音寺）待按 ART-02 重建后接入
     render_blend_cams(
         r"D:\AIworkspace\墨刀\blender\moyin_characters_lineup.blend",
         [
@@ -36,15 +37,5 @@ if __name__ == "__main__":
             ("Cam_Lineup_Back",  "02_chars_back.png"),
             ("Cam_Hero_Closeup", "03_char_moyinke_closeup.png"),
             ("Cam_Boss_Closeup", "04_char_boss_closeup.png"),
-        ],
-    )
-    render_blend_cams(
-        r"D:\AIworkspace\墨刀\blender\moyin_scene_hanyazhai.blend",
-        [
-            ("Cam_Zone1_Bamboo",    "05_scene_z1_bamboo.png"),
-            ("Cam_Zone2_Pass",      "06_scene_z2_pass.png"),
-            ("Cam_Zone3_Warehouse", "07_scene_z3_warehouse.png"),
-            ("Cam_Zone4_MainHall",  "08_scene_z4_mainhall.png"),
-            ("Cam_Full_Overview",   "09_scene_full_overview.png"),
         ],
     )

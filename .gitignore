@@ -1,13 +1,13 @@
 # ==============================================================================
 # 《墨隐 · 寒鸦寨》Git 忽略规则
-# 策略：仅追踪代码、文档、策划与美术管线规范及代表性概念美术；
-# 排除本地已有大型二进制美术资产、模型导出缓存与引擎临时目录。
+# 策略：仅追踪文档、美术需求管线规范、保留脚本及单张代表性古风舆图；
+# 排除本地大型美术资源包、Blender 二进制工程与模型导出文件。
 # ==============================================================================
 
-# 1. 本地已有美术资产（遵循仓库轻量化规则，不上传现有艺术资产目录）
+# 1. 本地美术资源目录（角色三视图、主角高精度模型、v3 场景 CG 资产包）
 art/
 
-# 2. Blender 源文件、二进制网格导出与预览渲染图（保留 blender/scripts/*.py）
+# 2. Blender 源文件、二进制网格导出与渲染预览图（保留 blender/scripts/*.py）
 blender/*.blend
 blender/*.blend1
 blender/*.glb
@@ -15,13 +15,7 @@ blender/characters/
 blender/renders/
 blender/scripts/__pycache__/
 
-# 3. Godot 4 编辑器缓存、自动导入资源与本地重型资产
-godot_moyin/.godot/
-godot_moyin/assets/models/
-godot_moyin/assets/textures/
-
-# 4. 旧版本备份与临时构建产物
-旧版本/
+# 3. 通用缓存、压缩包与大体积 3D 模型兜底忽略
 __pycache__/
 *.py[cod]
 *.tmp
@@ -29,14 +23,12 @@ __pycache__/
 *.zip
 *.rar
 *.7z
-
-# 5. 二进制 3D 模型与大体积通用纹理包兜底忽略
 *.glb
 *.gltf
 *.fbx
 *.blend
 *.blend1
 
-# 6. 允许纳入版本库的单张场景代表性概念美术
+# 4. 允许纳入版本库的单张权威古风舆图（供 GitHub 首页与文档直接预览）
 !docs/art_pipeline/concepts/
 !docs/art_pipeline/concepts/*
