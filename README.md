@@ -43,7 +43,7 @@
 - **[世界观背景与美术设定书（ART-01）](docs/art_pipeline/01_世界观背景与美术设定.md)** — 寒鸦寨背景故事、势力渊源、「五色墨韵」权威色板与四区光影剧本
 - **[场景地图与路线需求规格书（ART-02）](docs/art_pipeline/02_场景地图与路线需求规格.md)** — `160m × 52m` 全图拓扑、主路与侧翼绕行路线、掩体布局与相机净空约束
 - **[场景核心物体与构件清单（ART-03）](docs/art_pipeline/03_场景核心物体与构件清单.md)** — 36 项地形植被、中式建筑、机关交互与叙事道具精细规格
-- **[美术需求跟踪表与工单模板（ART-04）](docs/art_pipeline/04_美术需求跟踪表与工单模板.md)** — 当前排期看板、[标准工单模板](docs/art_pipeline/templates/art_requirement_ticket_template.md)及已立项正式需求单（[REQ-SCN-01](docs/art_pipeline/requirements/REQ-SCN-01_场景地图与动线关卡需求.md) / [02](docs/art_pipeline/requirements/REQ-SCN-02_四区核心建筑与环境构件需求.md) / [03](docs/art_pipeline/requirements/REQ-SCN-03_机关交互与搜刮撤离资产需求.md) / [04](docs/art_pipeline/requirements/REQ-SCN-04_水墨场景材质光影与氛围特效需求.md)）
+- **[美术需求跟踪表与工单模板（ART-04）](docs/art_pipeline/04_美术需求跟踪表与工单模板.md)** — 当前排期看板、[标准工单模板](docs/art_pipeline/templates/art_requirement_ticket_template.md)及已立项正式需求单（[REQ-SCN-01 地图动线](docs/art_pipeline/requirements/REQ-SCN-01_场景地图与动线关卡需求.md) / [02 核心构件](docs/art_pipeline/requirements/REQ-SCN-02_四区核心建筑与环境构件需求.md) / [03 机关交互](docs/art_pipeline/requirements/REQ-SCN-03_机关交互与搜刮撤离资产需求.md) / [04 材质光影](docs/art_pipeline/requirements/REQ-SCN-04_水墨场景材质光影与氛围特效需求.md) / **[05 游戏CG全视角图](docs/art_pipeline/requirements/REQ-SCN-05_游戏CG级场景全视角图需求.md)**）
 
 ---
 
