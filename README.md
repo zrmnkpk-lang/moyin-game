@@ -26,7 +26,7 @@
 | [godot_moyin/](godot_moyin/) | **Godot 4.7.2 (Forward+)** 原生 3D 工程（独立物理碰撞、Mixamo 重定向、三套自定义水墨 Shader 与离线合成音效） |
 | [blender/scripts/](blender/scripts/) | Blender 5.3 自动化水墨节点、4 区场景与 5 角色生成脚本 |
 | [docs/00_项目说明书.md](docs/00_项目说明书.md) | **完整项目说明书**（核心机制、双端数值对照、架构拆解与运行指南） |
-| [docs/art_pipeline/](docs/art_pipeline/) | **完整场景美术需求管线**（世界观、五色墨韵美术设定、160m×52m 地图路线、36+ 核心构件清单与工单看板） |
+| [docs/art_pipeline/](docs/art_pipeline/) | **完整场景美术需求管线（v3）**（世界观与镇音寺设定、三大场景+短竹林小道地图路线、40 项核心构件、游戏 CG 全视角图与古风游戏大地图需求） |
 
 ---
 
@@ -38,12 +38,13 @@
 - **[3D 动作与音效需求规格书（DOC-02）](docs/02_音效与动作需求规格书.md)** — 5 大角色 60fps 骨骼动作帧窗与 35+ 武侠音效规范
 - **[Godot 战斗音效与粒子打击感清单](godot_moyin/docs/战斗音效与粒子打击感优化清单.md)** — Hitstop、震屏、FOV 冲击、墨迹对象池与合成音频清单
 
-### 场景美术需求管线（本次新增）
-- **[美术需求管线总览与标准规范（ART-00）](docs/art_pipeline/00_美术需求管线总览与标准规范.md)** — G0–G6 七阶段门禁流程、命名规范、面数/DrawCall 预算与 QA 验收标准
-- **[世界观背景与美术设定书（ART-01）](docs/art_pipeline/01_世界观背景与美术设定.md)** — 寒鸦寨背景故事、势力渊源、「五色墨韵」权威色板与四区光影剧本
-- **[场景地图与路线需求规格书（ART-02）](docs/art_pipeline/02_场景地图与路线需求规格.md)** — `160m × 52m` 全图拓扑、主路与侧翼绕行路线、掩体布局与相机净空约束
-- **[场景核心物体与构件清单（ART-03）](docs/art_pipeline/03_场景核心物体与构件清单.md)** — 36 项地形植被、中式建筑、机关交互与叙事道具精细规格
-- **[美术需求跟踪表与工单模板（ART-04）](docs/art_pipeline/04_美术需求跟踪表与工单模板.md)** — 当前排期看板、[标准工单模板](docs/art_pipeline/templates/art_requirement_ticket_template.md)及已立项正式需求单（[REQ-SCN-01 地图动线](docs/art_pipeline/requirements/REQ-SCN-01_场景地图与动线关卡需求.md) / [02 核心构件](docs/art_pipeline/requirements/REQ-SCN-02_四区核心建筑与环境构件需求.md) / [03 机关交互](docs/art_pipeline/requirements/REQ-SCN-03_机关交互与搜刮撤离资产需求.md) / [04 材质光影](docs/art_pipeline/requirements/REQ-SCN-04_水墨场景材质光影与氛围特效需求.md) / **[05 游戏CG全视角图](docs/art_pipeline/requirements/REQ-SCN-05_游戏CG级场景全视角图需求.md)**）
+### 场景美术需求管线（v3 · 三大主场景 + 过渡竹林小道 → 镇音寺）
+- **[美术需求管线总览与标准规范（ART-00）](docs/art_pipeline/00_美术需求管线总览与标准规范.md)** — G0–G6 门禁流程（含古风大地图与游戏 CG 全视角图包）、命名规范与性能预算
+- **[世界观背景与美术设定书（ART-01）](docs/art_pipeline/01_世界观背景与美术设定.md)** — 寒鸦岭与百年古刹「镇音寺」背景故事、「五色墨韵」权威色板与光影剧本
+- **[场景地图与路线需求规格书（ART-02）](docs/art_pipeline/02_场景地图与路线需求规格.md)** — `196m × 56m` 三大主场景（竹林 / 山寨大营 / 镇音寺）+ 短竹林小道共 10 节点拓扑、主/支路线与相机净空
+- **[场景核心物体与构件清单（ART-03）](docs/art_pipeline/03_场景核心物体与构件清单.md)** — 40 项地形植被、小营地、山寨建筑、镇音古刹、机关交互与叙事道具规格
+- **[美术需求跟踪表与工单模板（ART-04）](docs/art_pipeline/04_美术需求跟踪表与工单模板.md)** — 当前排期看板、[标准工单模板](docs/art_pipeline/templates/art_requirement_ticket_template.md)及全部 6 份正式需求单：
+  - [REQ-SCN-01 地图动线](docs/art_pipeline/requirements/REQ-SCN-01_场景地图与动线关卡需求.md) · [REQ-SCN-02 核心构件](docs/art_pipeline/requirements/REQ-SCN-02_三大场景核心建筑与环境构件需求.md) · [REQ-SCN-03 机关交互](docs/art_pipeline/requirements/REQ-SCN-03_机关交互与搜刮撤离资产需求.md) · [REQ-SCN-04 材质光影](docs/art_pipeline/requirements/REQ-SCN-04_水墨场景材质光影与氛围特效需求.md) · **[REQ-SCN-05 游戏CG全视角图](docs/art_pipeline/requirements/REQ-SCN-05_游戏CG级场景全视角图需求.md)** · **[REQ-SCN-06 古风场景大地图](docs/art_pipeline/requirements/REQ-SCN-06_古风游戏场景大地图绘制需求.md)**
 
 ---
 
