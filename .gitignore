@@ -1,0 +1,42 @@
+# ==============================================================================
+# 《墨隐 · 寒鸦寨》Git 忽略规则
+# 策略：仅追踪代码、文档、策划与美术管线规范及代表性概念美术；
+# 排除本地已有大型二进制美术资产、模型导出缓存与引擎临时目录。
+# ==============================================================================
+
+# 1. 本地已有美术资产（遵循仓库轻量化规则，不上传现有艺术资产目录）
+art/
+
+# 2. Blender 源文件、二进制网格导出与预览渲染图（保留 blender/scripts/*.py）
+blender/*.blend
+blender/*.blend1
+blender/*.glb
+blender/characters/
+blender/renders/
+blender/scripts/__pycache__/
+
+# 3. Godot 4 编辑器缓存、自动导入资源与本地重型资产
+godot_moyin/.godot/
+godot_moyin/assets/models/
+godot_moyin/assets/textures/
+
+# 4. 旧版本备份与临时构建产物
+旧版本/
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+*.zip
+*.rar
+*.7z
+
+# 5. 二进制 3D 模型与大体积通用纹理包兜底忽略
+*.glb
+*.gltf
+*.fbx
+*.blend
+*.blend1
+
+# 6. 允许纳入版本库的单张场景代表性概念美术
+!docs/art_pipeline/concepts/
+!docs/art_pipeline/concepts/*
